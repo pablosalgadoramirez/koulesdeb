@@ -1,0 +1,37 @@
+This package was debianized by Klee Dienes.
+
+Later it has been maintained by Wichert Akkerman and Aaron Lehmann. Many thanks
+for your work!
+
+The current maintainer is Debian Games Team
+<pkg-games-devel@lists.alioth.debian.org>, package rebuild by Alexander Schmehl
+<tolimar@debian.org> on Fri, 18 Aug 2006 13:02:23 +0200.
+
+It was downloaded from <http://www.paru.cas.cz/~hubicka/koules/English/koules.html>
+
+Upstream Author: JAHUSOFT, Jan Hubicka <hubicka@limax.paru.cas.cz>
+
+Copyright: 1995,1996 by Jan Hubicka, Kamil Toman, Ludvik Tesar, Thomas A. K. Kjaer,
+	Lutz Vieweg, Thomas Marsh, Rick Sayre, Joe  Rumsey and S. M. Patel
+
+License:
+
+   This package is free software; you can redistribute it and/or modify
+   it under the terms of the GNU General Public License as published by
+   the Free Software Foundation; either version 2 of the License, or
+   (at your option) any later version.
+
+   This package is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+   GNU General Public License for more details.
+
+   You should have received a copy of the GNU General Public License
+   along with this package; if not, write to the Free Software
+   Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA
+
+On Debian systems, the complete text of the GNU General
+Public License can be found in `/usr/share/common-licenses/GPL'.
+
+The Debian packaging is (C) 2006, Alexander Schmehl <tolimar@debian.org> and
+is licensed under the GPL, see above.

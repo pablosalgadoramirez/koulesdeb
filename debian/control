@@ -1,0 +1,20 @@
+Source: koules
+Section: games
+Priority: optional
+Maintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>
+Uploaders: Alexander Schmehl <tolimar@debian.org>
+Build-Depends: debhelper (>= 5), xutils (>= 4.0.1-1), libx11-dev, libxext-dev, sharutils
+Standards-Version: 3.7.2
+
+Package: koules
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Recommends: tcl8.3, tk8.3
+Description: Space action game for X11
+ A somewhat abstract space action game for X11 with sound.
+ Supports multiplayer deathmatch and cooperative play.
+ .
+ Koules is a fast action arcade-style game. This version is compiled for X11.
+ It has cool 256 color graphics, a multiplayer mode for up to 5 players, full
+ sound and, of course, network support. Koules is an original idea. The first
+ version of Koules was developed from scratch by Jan Hubicka in July 1995.

@@ -1,0 +1,87 @@
+#!/usr/bin/make -f
+# -*- makefile -*-
+# Sample debian/rules that uses debhelper.
+# This file was originally written by Joey Hess and Craig Small.
+# As a special exception, when this file is copied by dh-make into a
+# dh-make output file, you may use that output file without restriction.
+# This special exception was added by Craig Small in version 0.37 of dh-make.
+
+# Uncomment this to turn on verbose mode.
+#export DH_VERBOSE=1
+
+
+
+
+CFLAGS = -Wall -g
+
+ifneq (,$(findstring noopt,$(DEB_BUILD_OPTIONS)))
+	CFLAGS += -O0
+else
+	CFLAGS += -O2
+endif
+
+configure: configure-stamp
+configure-stamp:
+	dh_testdir
+	xmkmf
+	make Makefile
+	make Makefiles
+	touch configure-stamp
+
+
+build: build-stamp
+
+build-stamp: configure-stamp 
+	dh_testdir
+	# new xmkmf stuff does strange things with the manpage
+	# this is a workaround
+	if [ ! -s xkoules.man ]; then ln -sf xkoules.6 xkoules.man; fi
+	$(MAKE) KOULESDIR=/usr/games SOUNDDIR=/usr/share/games/koules MANDIR=/usr/share/man/man6
+	/usr/bin/uudecode debian/koules.png.uu -o debian/koules.png
+	touch $@
+
+clean:
+	dh_testdir
+	dh_testroot
+	rm -f build-stamp configure-stamp
+	-$(MAKE) clean
+	dh_clean debian/koules.png
+
+install: build
+	dh_testdir
+	dh_testroot
+	dh_clean -k 
+	dh_installdirs
+	$(MAKE) install KOULESDIR=$(CURDIR)/debian/koules/usr/games SOUNDDIR=$(CURDIR)/debian/koules/usr/share/games/koules MANDIR=$(CURDIR)/debian/koules/usr/share/man/man6
+	dh_install debian/koules.xpm /usr/share/pixmaps/
+	dh_install debian/koules.png /usr/share/pixmaps/
+	dh_install -s debian/koules.desktop /usr/share/applications/
+	dh_link /usr/games/xkoules /usr/games/koules
+	dh_link ./usr/share/man/man6/xkoules.6.gz ./usr/share/man/man6/koules.6.gz
+
+
+# Build architecture-independent files here.
+binary-indep: build install
+
+# Build architecture-dependent files here.
+binary-arch: build install
+	dh_testdir
+	dh_testroot
+	dh_installchangelogs ChangeLog
+	dh_installdocs
+	dh_installmenu
+	dh_desktop
+	dh_installexamples
+	dh_installman
+	dh_link
+	dh_strip
+	dh_compress
+	dh_fixperms
+	dh_installdeb
+	dh_shlibdeps
+	dh_gencontrol
+	dh_md5sums
+	dh_builddeb
+
+binary: binary-indep binary-arch
+.PHONY: build clean binary-indep binary-arch binary install configure

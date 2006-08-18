@@ -1,0 +1,6 @@
+?package(koules):needs="X11" section="Games/Arcade"\
+  hints="X,2D"\
+  title="koules" command="/usr/games/xkoules"\
+  icon="/usr/share/pixmaps/koules.xpm" \
+  longtitle="Space action game for X11"
+

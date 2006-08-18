@@ -1,0 +1,177 @@
+koules (1.4-12) unstable; urgency=low
+
+  * New Maintainer (Closes: #353391)
+  * Accepting previous NMUs by Amaya (Many thanks!) (Closes: #331719, #346960)
+  * fixing menu Icon (Closes: #36709)
+    - Thanks to David Kimdon for the patch!
+  * fixing typo in game messages (Closes: #224228)
+    - Thanks to Jeff Breidenbach for reporting and submiting a patch!
+  * adding hints to menu file (Closes: #311027)
+  * using debhelper for the package
+    - tweaking standars version to 3.7.2 while doing so ;)
+    - main difference:  Stuff is installed to /usr/share/games/koules not
+      /usr/lib
+  * installing manpage and koules symlink to xkoules manpage (Closes: #195243)
+  * installing desktop file and icon
+
+ -- Alexander Schmehl <tolimar@debian.org>  Fri, 18 Aug 2006 12:48:08 +0200
+
+koules (1.4-11.2) unstable; urgency=low
+
+  * Non-maintainer upload.
+  * Get rid of the /usr/doc link in postinst (Closes: #331719).
+
+ -- Amaya Rodrigo Sastre <amaya@debian.org>  Sun, 16 Jul 2006 22:08:17 +0200
+
+koules (1.4-11.1) unstable; urgency=low
+
+  * Non-maintainer upload.
+  * Remove Build-Dependency on xlibs-dev, now Build-depend on libx11-dev
+    and libxext-dev (Closes: #346960).
+  * Credit and Big Thanks to Nico Golde <nico@ngolde.de> for the patch and
+    testing.
+
+ -- Amaya Rodrigo Sastre <amaya@debian.org>  Wed, 18 Jan 2006 21:42:57 +0100
+
+koules (1.4-11) unstable; urgency=low
+
+  * Fix sndsrv issue on 'unsigned char' platforms (Closes: #181213)
+  * Clean up a symlink in the clean target
+  * Fix multi-line string literals
+
+ -- Aaron Lehmann <aaronl@vitelus.com>  Sat, 01 Mar 2003 09:19:08 -0800
+
+koules (1.4-10) unstable; urgency=low
+
+  * Improve long description (Closes: #172535)
+
+ -- Aaron Lehmann <aaronl@vitelus.com>  Sat, 11 Jan 2003 22:15:40 -0800
+
+koules (1.4-9) unstable; urgency=low
+
+  * xmkmf broke the build. Thanks Paul Slootman <paul@wurtel.net> for
+    pointing it out and suggesting a workaround. No thanks to xmkmf for
+    continuously breaking. Looking at making a normal makefile for the
+    package.
+
+ -- Aaron Lehmann <aaronl@vitelus.com>  Mon, 20 Aug 2001 19:02:30 -0700
+
+koules (1.4-8) unstable; urgency=low
+
+  * Whoops. 1.4-6 added a symlink in a gravely incorrect way. Nobody
+    noticed until 1.4-7 came out. Fixed by using ln -sf
+    (Closes: #105809, #105817, #105855)
+  * Fix implicit declaration of gettimeofday()
+
+ -- Aaron Lehmann <aaronl@vitelus.com>  Thu, 19 Jul 2001 07:35:52 -0700
+
+koules (1.4-7) unstable; urgency=low
+
+  * Fix build on PA-RISC, thanks Josip Rodin (Closes: #104851)
+
+ -- Aaron Lehmann <aaronl@vitelus.com>  Wed, 18 Jul 2001 05:48:29 -0700
+
+koules (1.4-6) unstable; urgency=low
+
+  * Add 'koules' as a symlink to xkoules. I imagine it's good practice to have an executable with the same name as the package.
+  * Package koules.tcl as 'startkoules'. So, reccomend tcl8.3 and tk8.3 :(.
+
+ -- Aaron Lehmann <aaronl@vitelus.com>  Sat, 23 Dec 2000 18:14:18 -0800
+
+koules (1.4-5) unstable; urgency=high
+
+  * Make the package removable!
+
+ -- Aaron Lehmann <aaronl@vitelus.com>  Wed, 22 Nov 2000 13:31:10 -0800
+
+koules (1.4-4) unstable; urgency=low
+
+  * Applied patch to make it build with gcc295 from Colin Watson <cjw44@flatline.org.uk>
+
+ -- Aaron Lehmann <aaronl@vitelus.com>  Tue, 21 Nov 2000 16:11:40 -0800
+
+koules (1.4-3) unstable; urgency=low
+
+  * Apply security fix to sound code
+
+ -- Aaron Lehmann <aaronl@vitelus.com>  Mon, 20 Nov 2000 21:37:07 -0800
+
+koules (1.4-2) unstable; urgency=low
+
+  * New maintainer
+  * Fixed to compile under modern Debian, with the aid of gcc272
+  * Added Build-Depends for X Windows libraries and utilities
+  * Removed OS2 files from the installed documentation
+  * Fixed Lintian errors:
+    * Fixed path to GPL
+    * Moved docs and manpages to /usr/share
+    * Removed GPL from installed documentation
+    * Manage doc symlink in postinst/prerm
+    * Pass -isp option to dpkg-gencontrol to make it include Priority and Section info in binary package
+
+ -- Aaron Lehmann <aaronl@vitelus.com>  Mon, 20 Nov 2000 20:53:40 -0800
+
+koules (1.4-1.2) frozen unstable; urgency=low
+
+  * Non-mainatiner release.
+  * Fixed menu icon path.
+
+ -- Marcus Brinkmann <Marcus.Brinkmann@ruhr-uni-bochum.de>  Fri, 13 Mar 1998 14:07:12 +0100
+
+koules (1.4-1.1) unstable; urgency=low
+
+  * Non-mainatiner release.
+  * Changed standard to 2.4.0.0 (because I don't have precognition).
+
+ -- Marcus Brinkmann <Marcus.Brinkmann@ruhr-uni-bochum.de>  Fri, 13 Mar 1998 14:07:12 +0100
+
+koules (1.4-1) unstable; urgency=low
+
+  * Non-mainatiner release.
+  * New upstream version, now free because upstream author rewrote parts of
+    non-dfsg-compliant code.
+  * Added icon and menu entry.
+  * Changed standard to 2.4.0.1 (hopefully it is compliant ;)
+
+ -- Marcus Brinkmann <Marcus.Brinkmann@ruhr-uni-bochum.de>  Thu, 12 Mar 1998 15:25:13 +0100
+
+koules (1.3-2.1) unstable; urgency=low
+
+  * Non-maintainer libc6 release.
+  * rcfiles.c: include errno.h
+
+ -- Joey Hess <joeyh@master.debian.org>  Sun, 16 Nov 1997 01:34:21 -0500
+
+koules (1.3-2) contrib; urgency=low
+
+  * Fixed bad version number (fixes #7372).
+  * Added check for ENOENT when reading configuration files (fixes #5883).
+  
+ -- Klee Dienes <klee@debian.org>  Tue, 25 Feb 1997 13:35:53 -0500
+
+koules (1.3-1) contrib; urgency=low
+
+  * Updated to new upstream version (fixes #6865).
+  * Minor packaging changes.
+  
+ -- Klee Dienes <klee@debian.org>  Sat, 8 Feb 1997 13:37:58 -0500
+
+koules (1.2-3) contrib; urgency=low
+
+  * Minor packaging changes.
+  * Updated to use dpkg-shlibdeps.
+
+ -- Klee Dienes <klee@debian.org>  Sat, 2 Nov 1996 22:07:33 -0700
+
+koules (1.2-2) contrib; urgency=low
+
+  * Upgraded to new packaging format.
+  * Upgraded to new upstream version.
+
+ -- Klee Dienes <klee@debian.org>  Wed, 4 Sep 1996 23:16:37 -0700
+
+koules (1.2-1) contrib; urgency=low
+
+  * Initial release.
+
+ -- Klee Dienes <klee@debian.org>  Sat, 8 Jun 1996 13:41:53 -0700
