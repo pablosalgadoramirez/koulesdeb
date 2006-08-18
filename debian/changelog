@@ -1,3 +1,9 @@
+koules (1.4-14) UNRELEASED; urgency=low
+
+  * NOT RELEASED YET
+
+ -- Alexander Schmehl <alex@schmehl.info>  Fri, 18 Aug 2006 18:07:04 +0200
+
 koules (1.4-13) unstable; urgency=low
 
   * Finnally applying patch from Guus Sliepen to fix segfaults on 64-bit archs
