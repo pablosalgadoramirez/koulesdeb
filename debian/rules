@@ -1,4 +1,4 @@
-#!/USr/bin/make -f
+#!/usr/bin/make -f
 # -*- makefile -*-
 # Sample debian/rules that uses debhelper.
 # This file was originally written by Joey Hess and Craig Small.
