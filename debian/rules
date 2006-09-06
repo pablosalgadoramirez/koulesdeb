@@ -36,7 +36,7 @@ build-stamp: configure-stamp
 	# new xmkmf stuff does strange things with the manpage
 	# this is a workaround
 	if [ ! -s xkoules.man ]; then ln -sf xkoules.6 xkoules.man; fi
-	$(MAKE) KOULESDIR=/usr/games SOUNDDIR=/usr/share/games/koules MANDIR=/usr/share/man/man6
+	$(MAKE) KOULESDIR=/usr/games SOUNDDIR=/usr/lib/games/koules MANDIR=/usr/share/man/man6
 	/usr/bin/uudecode debian/koules.png.uu -o debian/koules.png
 	touch $@
 
