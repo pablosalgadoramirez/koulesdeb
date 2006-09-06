@@ -1,8 +1,11 @@
-koules (1.4-14) UNRELEASED; urgency=low
+koules (1.4-14) unstable; urgency=low
 
-  * NOT RELEASED YET
+  * The "It's not a script!  It's a space station!" release
+  * Move arch dependend sound server binary from /usr/share/games/koules to
+    /usr/lib/... (Closes: #386311)
+    - created some symlinks for the soundfiles
 
- -- Alexander Schmehl <alex@schmehl.info>  Fri, 18 Aug 2006 18:07:04 +0200
+ -- Alexander Schmehl <alex@schmehl.info>  Wed,  6 Sep 2006 21:54:19 +0200
 
 koules (1.4-13) unstable; urgency=low
 
