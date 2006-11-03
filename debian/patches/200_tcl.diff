@@ -1,0 +1,27 @@
+--- koules-1.4.orig/koules.tcl
++++ koules-1.4/koules.tcl
+@@ -3,9 +3,9 @@
+ # This is simple user (anti)friendly dialog for starting koules
+ # Only reason why I did it is that I wanted to try tcl/tk
+ #files - configure here if paths are differ
+-set xkoules "/usr/bin/X11/xkoules"
+-set koulessvga "/usr/local/bin/koules.svga"
+-set koulessound "/usr/local/lib/koules/creator1.raw"
++set xkoules "/usr/games/xkoules"
++set koulessvga "/usr/games/koules.svga"
++set koulessound "/usr/lib/games/koules/creator1.raw"
+ set config "~/.xkoules.opt"
+ set revision 1.1
+ # Set default
+--- koules-1.4.orig/startkoules
++++ koules-1.4/startkoules
+@@ -0,0 +1,9 @@
++#!/bin/sh
++if [ ! -f /usr/bin/wish ]; then
++	echo "Sorry, this script requires the tcl8.3 and tk8.3 packages to be installed."
++	echo "They are not a dependency of the koules package in case you don't want to use"
++	echo "this script. Please install those packages and execute this script again."
++	exit 1
++fi
++
++exec /usr/bin/wish /usr/lib/games/koules/koules.tcl

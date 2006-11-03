@@ -1,0 +1,22 @@
+--- koules-1.4.orig/xlib/interface.c
++++ koules-1.4/xlib/interface.c
+@@ -154,7 +155,7 @@
+ 	  {
+ 	    register unsigned char *data = (unsigned char *) source.vbuff,
+ 	                   *end = (unsigned char *) source.vbuff + MAPWIDTH * (MAPHEIGHT + 20);
+-	    register unsigned long *out = (unsigned long *) source.ximage->data;
++	    register uint32_t *out = (uint32_t *) source.ximage->data;
+ 	    while (data < end)
+ 	      {
+ 		*out = rpixels[*data];
+--- koules-1.4.orig/koules.sndsrv.linux.c
++++ koules-1.4/koules.sndsrv.linux.c
+@@ -181,7 +180,7 @@
+ void
+ do_everything (int dsp, int is_pcsp)
+ {
+-  char            k;
++  signed char     k;
+   int             i, j;
+   int             terminate = -1;	/* Which Sound to Terminate                              */
+   int             playing[16];	/* Sound numbers that we are playing                     */

@@ -1,0 +1,86 @@
+--- koules-1.4.orig/xlib/shmbitmap.c
++++ koules-1.4/xlib/shmbitmap.c
+@@ -248,7 +248,6 @@
+ 	    "idivl %3\n\t"
+ :	    "=a" (result)	/* out */
+ :	    "a" (m1), "d" (m2), "g" (d)		/* in */
+-:	    "ax", "dx"		/* mod */
+     );
+   return result;
+ }
+--- koules-1.4.orig/xlib/inlstring.h
++++ koules-1.4/xlib/inlstring.h
+@@ -238,13 +238,12 @@
+ static INLINE void *
+ __memcpy_aligndest (void *dest, const void *src, int n)
+ {
+-  __asm__         __volatile__ ("
+-				cmpl $3, %%ecx
+-				ja 1f
+-				call * __memcpy_jumptable (, %%ecx, 4)
+-				jmp 2f
+-				1:call __memcpyasm_regargs
+-				"
++  __asm__         __volatile__ (
++				"cmpl $3, %%ecx\n\t"
++				"ja 1f\n\t"
++				"call * __memcpy_jumptable (, %%ecx, 4)\n\t"
++				"jmp 2f\n\t"
++				"1:call __memcpyasm_regargs\n\t"
+ 				:
+ 				:"b"            (dest), "d" (src), "c" (n)
+ 				:"ax", "0", "1", "2");
+@@ -255,14 +254,13 @@
+ static INLINE void *
+ __memcpy_destaligned (void *dest, const void *src, int n)
+ {
+-  __asm__         __volatile__ ("
+-				cmpl $32, %%ecx
+-				ja 1f
+-				call * __memcpy_jumptable (, %%ecx, 4)
+-				jmp 2f
+-				1:call __memcpyasm_regargs_aligned
+-				2:
+-				"
++  __asm__         __volatile__ (
++				"cmpl $32, %%ecx\n\t"
++				"ja 1f\n\t"
++				"call * __memcpy_jumptable (, %%ecx, 4)\n\t"
++				"jmp 2f\n\t"
++				"1:call __memcpyasm_regargs_aligned\n\t"
++				"2:\n\t"
+ 				:
+ 				:"b"            (dest), "d" (src), "c" (n)
+ 				:"ax", "0", "1", "2");
+@@ -273,14 +271,13 @@
+ static INLINE void *
+ __memcpy_balanced (void *dest, const void *src, int n)
+ {
+-  __asm__         __volatile__ ("
+-				cmpl $19, %%ecx
+-				ja 1f
+-				call * __memcpy_jumptable (, %%ecx, 4)
+-				jmp 2f
+-				1:call __memcpyasm_regargs
+-				2:
+-				"
++  __asm__         __volatile__ (
++				"cmpl $19, %%ecx\n\t"
++				"ja 1f\n\t"
++				"call * __memcpy_jumptable (, %%ecx, 4)\n\t"
++				"jmp 2f\n\t"
++				"1:call __memcpyasm_regargs\n\t"
++				"2:\n\t"
+ 				:
+ 	     :"b"            ((long) dest), "d" ((long) src), "c" ((long) n)
+ 				:"ax", "bx", "cx", "dx");
+--- koules-1.4.orig/font.c
++++ koules-1.4/font.c
+@@ -58,7 +58,6 @@
+ 	    "idivl %3\n\t"
+ :	    "=a" (result)	/* out */
+ :	    "a" (m1), "d" (m2), "g" (d)		/* in */
+-:	    "ax", "dx"		/* mod */
+     );
+   return result;
+ }

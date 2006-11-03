@@ -1,8 +1,40 @@
-koules (1.4-15) UNRELEASED; urgency=low
+koules (1.4-15) unstable; urgency=high
 
-  * NOT RELEASED YET
+  * Use quilt for patch management.
 
- -- Alexander Schmehl <tolimar@debian.org>  Wed,  6 Sep 2006 23:08:16 +0200
+  * debian/control:
+    + Uncapitalised short description and add the word "abstract" to it.
+    + Slightly reworded long description.
+    + Build-depend on quilt.
+    + Added myself to the uploaders.
+
+  * debian/patches/000_build_rules.diff:
+    + New patch from old diff: add proper build rules.
+  * debian/patches/050_defines.diff:
+    + New patch from old diff: set compile-time paths and features.
+  * debian/patches/100_spelling.diff:
+    + New patch from old diff: spelling fixes.
+  * debian/patches/101_buffer_overflow.diff:
+    + New patch from old diff: fix a buffer overflow in commandline
+      handling.
+  * debian/patches/102_includes.diff:
+    + New patch from old diff: add missing headers.
+    + Add missing <string.h> to xlib/text.c.
+  * debian/patches/103_asm.diff:
+    + New patch from old diff: fix asm syntax.
+  * debian/patches/104_types.diff:
+    + New patch from old diff: fix types to avoid crashes on 64-bit arches
+      and on powerpc.
+  * debian/patches/105_save_file.diff:
+    + New patch from old diff: do not exit if the save file was not found.
+  * debian/patches/200_tcl.diff:
+    + New patch from old diff: fix paths in the tcl script and add a
+      wrapper to warn about the missing interpreter.
+
+  * debian/patches/106_shm_check.diff:
+    + Fix MIT-SHM detection code for remote displays (Closes: #392983).
+
+ -- Sam Hocevar (Debian packages) <sam+deb@zoy.org>  Fri,  3 Nov 2006 11:25:44 +0100
 
 koules (1.4-14) unstable; urgency=low
 

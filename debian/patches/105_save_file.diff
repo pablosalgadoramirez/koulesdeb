@@ -1,0 +1,32 @@
+--- koules-1.4.orig/rcfiles.c
++++ koules-1.4/rcfiles.c
+@@ -126,9 +127,11 @@
+ #endif
+   if ((controls = fopen (fullname, "r")) == NULL)
+     {
+-      printf ("could not open save file:%s\n"
+-	      "using default values\n", fullname);
+-      perror ("error");
++      if (errno != ENOENT) {
++        perror ("error");
++        printf ("could not open save file:%s\n"
++	        "using default values\n", fullname);
++      }
+       goto skip;
+     }
+   fread (keys, 1, sizeof (keys), controls);	/*save user defined keys */
+@@ -157,9 +160,11 @@
+ #endif
+   if ((levels = fopen (fullname, "r")) == NULL)
+     {
+-      printf ("could not open save file:%s\n"
+-	      "using default values\n", fullname);
+-      perror ("error");
++      if (errno != ENOENT) {
++        printf ("could not open save file:%s\n"
++   	        "using default values\n", fullname);
++        perror ("error");
++      }
+       return;
+     }
+ 

@@ -1,0 +1,26 @@
+--- koules-1.4.orig/Makefile.svgalib
++++ koules-1.4/Makefile.svgalib
+@@ -116,6 +116,6 @@
+ 
+ .depend:
+ 	echo '# Program dependencies' >.depend
+-	gcc -I svgalib $(DEFINES) -MM $(patsubst %.o,%.c,$(PROGS_O)) >>.depend
++	$(CC) -I svgalib $(DEFINES) -MM $(patsubst %.o,%.c,$(PROGS_O)) >>.depend
+ 
+ include .depend
+--- koules-1.4.orig/Imakefile
++++ koules-1.4/Imakefile
+@@ -73,7 +73,12 @@
+ 
+ LOCAL_LIBRARIES = util/libutils.a xlib/libxlib.a $(NASLIB) $(XLIB) $(EXTRALIB)  -lm 
+ DEPLIBS= util/libutils.a xlib/libxlib.a $(DEPXLIB)
+- 
++
++util/libutils.a::
++	cd util && make libutils.a
++
++xlib/libxlib.a::
++	cd xlib && make libxlib.a
+ 
+ MakeSubdirs($(SUBDIRS))
+ DependSubdirs($(SUBDIRS))
