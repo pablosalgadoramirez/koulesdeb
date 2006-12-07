@@ -1,3 +1,11 @@
+koules (1.4-16) UNRELEASED; urgency=low
+
+  [ Gonéri Le Bouder ]
+  * remove Applications from Categorie in the desktop file since it's not
+    an official categorie
+
+ -- Gonéri Le Bouder <goneri@rulezlan.org>  Thu,  7 Dec 2006 23:08:20 +0100
+
 koules (1.4-15) unstable; urgency=high
 
   * Use quilt for patch management.
