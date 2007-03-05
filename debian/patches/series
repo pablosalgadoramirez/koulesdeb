@@ -8,3 +8,4 @@
 105_save_file.diff
 106_shm_check.diff
 200_tcl.diff
+300_kfreebsd-gnu.diff

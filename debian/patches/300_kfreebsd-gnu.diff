@@ -1,0 +1,22 @@
+--- koules-1.4.orig/koules.sndsrv.freebsd.c
++++ koules-1.4/koules.sndsrv.freebsd.c
+@@ -14,7 +14,7 @@
+ #include <unistd.h>
+ #include <fcntl.h>
+ #include <sys/ioctl.h>
+-#include <machine/soundcard.h>
++#include <sys/soundcard.h>
+ #include <sys/time.h>
+ #include <signal.h>
+ #include <string.h>
+--- koules-1.4.orig/Iconfig
++++ koules-1.4/Iconfig
+@@ -92,7 +92,7 @@
+ #endif
+ #endif
+ 
+-#if defined(FreeBSDArchitecture)
++#if defined(FreeBSDArchitecture) || defined(KFreeBSDArchitecture)
+ SYSDEFS = 
+ #if !defined(NAS_SOUND)&&!defined(RSOUND)
+ #define SOUND

@@ -3,8 +3,9 @@ koules (1.4-16) UNRELEASED; urgency=low
   [ Gonéri Le Bouder ]
   * remove Applications from Categorie in the desktop file since it's not
     an official categorie
+  * add patch by Auriel Jarno to fix the build on kFreeBSD (#413511)
 
- -- Gonéri Le Bouder <goneri@rulezlan.org>  Thu,  7 Dec 2006 23:08:20 +0100
+ -- Gonéri Le Bouder <goneri@rulezlan.org>  Mon,  5 Mar 2007 18:27:50 +0100
 
 koules (1.4-15) unstable; urgency=high
 
