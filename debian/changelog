@@ -6,7 +6,11 @@ koules (1.4-16) UNRELEASED; urgency=low
   * add patch by Auriel Jarno to fix the build on kFreeBSD (#413511)
   * .desktop: french translation
 
- -- Gonéri Le Bouder <goneri@rulezlan.org>  Mon,  5 Mar 2007 18:27:50 +0100
+  [ Jon Dowland ]
+  * update menu section to "Games/Action" for menu policy transition.
+    Thanks Linas Žvirblis.
+
+ -- Jon Dowland <jon@alcopop.org>  Thu, 12 Jul 2007 11:32:10 +0100
 
 koules (1.4-15) unstable; urgency=high
 
