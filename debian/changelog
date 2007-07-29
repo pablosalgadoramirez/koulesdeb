@@ -1,4 +1,4 @@
-koules (1.4-16) UNRELEASED; urgency=low
+koules (1.4-16) unstable; urgency=low
 
   [ Gonéri Le Bouder ]
   * remove Applications from Categorie in the desktop file since it's not
