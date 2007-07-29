@@ -10,7 +10,7 @@ koules (1.4-16) unstable; urgency=low
   * update menu section to "Games/Action" for menu policy transition.
     Thanks Linas Žvirblis.
 
- -- Jon Dowland <jon@alcopop.org>  Thu, 12 Jul 2007 11:32:10 +0100
+ -- Alexander Schmehl <tolimar@debian.org>  Sun, 29 Jul 2007 20:45:20 +0200
 
 koules (1.4-15) unstable; urgency=high
 
