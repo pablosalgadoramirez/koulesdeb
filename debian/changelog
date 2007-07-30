@@ -2,6 +2,9 @@ koules (1.4-17) UNRELEASED; urgency=low
 
   * NOT RELEASED YET
 
+  [ Cyril Brulebois ]
+  * Added XS-Vcs-Svn and XS-Vcs-Browser fields in the control file.
+
  -- Alexander Schmehl <tolimar@debian.org>  Sun, 29 Jul 2007 20:59:12 +0200
 
 koules (1.4-16) unstable; urgency=low
