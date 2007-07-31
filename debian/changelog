@@ -8,6 +8,8 @@ koules (1.4-16) unstable; urgency=low
     an official categorie
   * add patch by Auriel Jarno to fix the build on kFreeBSD (#413511)
   * .desktop: french translation
+  * remove ./xkoules.man during the clean to fix two build in a row
+  * remove the dh-make header in the debian/rules
 
   [ Jon Dowland ]
   * update menu section to "Games/Action" for menu policy transition.
