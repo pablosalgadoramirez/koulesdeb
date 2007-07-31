@@ -1,21 +1,27 @@
-koules (1.4-16) unstable; urgency=low
+koules (1.4-17) unstable; urgency=low
 
   [ Cyril Brulebois ]
   * Added XS-Vcs-Svn and XS-Vcs-Browser fields in the control file.
+
+  [ Gonéri Le Bouder ]
+  * remove ./xkoules.man during the clean to be able to do two build in a row
+  * remove the dh-make header in the debian/rules
+
+ -- Alexander Schmehl <tolimar@debian.org>  Tue, 31 Jul 2007 21:27:40 +0000
+
+koules (1.4-16) unstable; urgency=low
 
   [ Gonéri Le Bouder ]
   * remove Applications from Categorie in the desktop file since it's not
     an official categorie
   * add patch by Auriel Jarno to fix the build on kFreeBSD (#413511)
   * .desktop: french translation
-  * remove ./xkoules.man during the clean to fix two build in a row
-  * remove the dh-make header in the debian/rules
 
   [ Jon Dowland ]
   * update menu section to "Games/Action" for menu policy transition.
     Thanks Linas Žvirblis.
 
- -- Alexander Schmehl <tolimar@debian.org>  Tue, 31 Jul 2007 21:27:40 +0000
+ -- Alexander Schmehl <tolimar@debian.org>  Sun, 29 Jul 2007 20:45:20 +0200
 
 koules (1.4-15) unstable; urgency=high
 
