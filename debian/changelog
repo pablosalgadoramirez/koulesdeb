@@ -1,3 +1,20 @@
+koules (1.4-18) UNRELEASED; urgency=low
+
+  [ Barry deFreese ]
+  * Add watch file
+  * Change long description to not include short description.
+  * Add homepage field in control
+  * 107_fix_xsynchronize.diff (Closes: #412056)
+    * Handle ARGB visuals properly
+  * 108_use_right_visual.diff
+    * Handle -y option
+  * Thanks to Peter De Wachter for the patches
+  * 109_fpe_fix.diff (Closes: #269840)
+    * Fixes floating point exceptions
+    * Thanks to Steffen Pingel for the patch
+
+ -- Barry deFreese <bddebian@comcast.net>  Fri, 26 Oct 2007 20:24:06 -0400
+
 koules (1.4-17) unstable; urgency=low
 
   [ Cyril Brulebois ]
@@ -5,6 +22,7 @@ koules (1.4-17) unstable; urgency=low
 
   [ Gonéri Le Bouder ]
   * remove ./xkoules.man during the clean to be able to do two build in a row
+    * (Closes: #424462)
   * remove the dh-make header in the debian/rules
 
  -- Alexander Schmehl <tolimar@debian.org>  Tue, 31 Jul 2007 21:27:40 +0000

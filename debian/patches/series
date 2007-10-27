@@ -7,5 +7,8 @@
 104_types.diff
 105_save_file.diff
 106_shm_check.diff
+107_fix_xsynchronize.diff
+108_use_right_visual.diff
 200_tcl.diff
 300_kfreebsd-gnu.diff
+109_fpe_fix.diff
