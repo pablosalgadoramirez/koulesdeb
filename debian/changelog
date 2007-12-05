@@ -1,7 +1,7 @@
 koules (1.4-17) unstable; urgency=low
 
   [ Cyril Brulebois ]
-  * Added XS-Vcs-Svn and XS-Vcs-Browser fields in the control file.
+  * Added Vcs-Svn and Vcs-Browser fields in the control file.
 
   [ Gonéri Le Bouder ]
   * remove ./xkoules.man during the clean to be able to do two build in a row
@@ -20,7 +20,6 @@ koules (1.4-17) unstable; urgency=low
   * 109_fpe_fix.diff (Closes: #269840)
     * Fixes floating point exceptions
     * Thanks to Steffen Pingel for the patch
-  * Remove XS- from VCS tags
   * Add myself to uploaders
 
  -- Barry deFreese <bddebian@comcast.net>  Wed, 05 Dec 2007 13:16:56 -0500
