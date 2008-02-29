@@ -1,3 +1,9 @@
+koules (1.4-18) UNRELEASED; urgency=low
+
+  * Remove deprecated Encoding key from .desktop file
+
+ -- Ansgar Burchardt <ansgar@43-1.org>  Fri, 29 Feb 2008 01:21:16 +0100
+
 koules (1.4-17) unstable; urgency=low
 
   [ Cyril Brulebois ]
