@@ -1,6 +1,7 @@
 koules (1.4-18) UNRELEASED; urgency=low
 
   * Remove deprecated Encoding key from .desktop file
+  * Build-depend on xutils-dev for xmkmf (Closes: #485207)
 
  -- Ansgar Burchardt <ansgar@43-1.org>  Fri, 29 Feb 2008 01:21:16 +0100
 
