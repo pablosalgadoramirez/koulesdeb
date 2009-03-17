@@ -7,6 +7,10 @@ koules (1.4-18) UNRELEASED; urgency=low
   [ Alexander Reichle-Schmehl ]
   * Adopt debian/control to my new name
 
+  [ Barry deFreese ]
+  * Update my e-mail address.
+  * Bump Standards Version to 3.8.1. (No changes needed).
+
  -- Alexander Reichle-Schmehl <tolimar@debian.org>  Wed, 25 Feb 2009 17:27:45 +0100
 
 koules (1.4-17) unstable; urgency=low
