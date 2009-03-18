@@ -11,6 +11,7 @@ koules (1.4-18) unstable; urgency=low
   * Update my e-mail address.
   * Fix some minor syntax issues in debian/copyright.
   * Remove deprecated xutils build dependency.
+  * Remove deprecated FilePattern from .desktop file.
   * Bump Standards Version to 3.8.1. (No changes needed).
 
  -- Barry deFreese <bdefreese@debian.org>  Tue, 17 Mar 2009 21:14:37 -0400
