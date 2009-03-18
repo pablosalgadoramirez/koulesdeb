@@ -1,4 +1,4 @@
-koules (1.4-18) UNRELEASED; urgency=low
+koules (1.4-18) unstable; urgency=low
 
   [ Ansgar Burchardt ]
   * Remove deprecated Encoding key from .desktop file
@@ -9,9 +9,11 @@ koules (1.4-18) UNRELEASED; urgency=low
 
   [ Barry deFreese ]
   * Update my e-mail address.
+  * Fix some minor syntax issues in debian/copyright.
+  * Remove deprecated xutils build dependency.
   * Bump Standards Version to 3.8.1. (No changes needed).
 
- -- Alexander Reichle-Schmehl <tolimar@debian.org>  Wed, 25 Feb 2009 17:27:45 +0100
+ -- Barry deFreese <bdefreese@debian.org>  Tue, 17 Mar 2009 21:14:37 -0400
 
 koules (1.4-17) unstable; urgency=low
 

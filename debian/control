@@ -3,7 +3,7 @@ Section: games
 Priority: optional
 Maintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>
 Uploaders: Alexander Reichle-Schmehl <tolimar@debian.org>, Sam Hocevar (Debian packages) <sam+deb@zoy.org>, Barry deFreese <bdefreese@debian.org>
-Build-Depends: debhelper (>= 5), quilt, xutils (>= 4.0.1-1), xutils-dev, libx11-dev, libxext-dev, sharutils
+Build-Depends: debhelper (>= 5), quilt, xutils-dev, libx11-dev, libxext-dev, sharutils
 Standards-Version: 3.8.1
 Homepage: http://www.ucw.cz/~hubicka/koules/English/koules.html
 Vcs-Svn: svn://svn.debian.org/svn/pkg-games/packages/trunk/koules/
