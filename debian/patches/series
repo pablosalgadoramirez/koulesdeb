@@ -9,6 +9,7 @@
 106_shm_check.diff
 107_fix_xsynchronize.diff
 108_use_right_visual.diff
+110_manpage_hyphens.diff
 200_tcl.diff
 300_kfreebsd-gnu.diff
 109_fpe_fix.diff
