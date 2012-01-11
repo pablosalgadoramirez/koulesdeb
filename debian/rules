@@ -18,31 +18,29 @@ endif
 configure: configure-stamp
 configure-stamp:
 	dh_testdir
-	QUILT_PATCHES=debian/patches quilt push -a || test $$? = 2
 	xmkmf
 	make Makefile
 	make Makefiles
 	touch configure-stamp
 
+build: build-indep build-arch
+build-indep: build-indep-stamp
+build-arch:
 
-build: build-stamp
-
-build-stamp: configure-stamp 
+build-indep-stamp: configure-stamp 
 	dh_testdir
 	# new xmkmf stuff does strange things with the manpage
 	# this is a workaround
 	if [ ! -s xkoules.man ]; then ln -sf xkoules.6 xkoules.man; fi
 	$(MAKE) KOULESDIR=/usr/games SOUNDDIR=/usr/lib/games/koules MANDIR=/usr/share/man/man6
-	/usr/bin/uudecode debian/koules.png.uu -o debian/koules.png
 	touch $@
 
 clean:
 	dh_testdir
 	dh_testroot
-	rm -f build-stamp configure-stamp xkoules.man
+	rm -f build-indep-stamp configure-stamp xkoules.man
 	[ ! -f Makefile ] || $(MAKE) distclean
-	QUILT_PATCHES=debian/patches quilt pop -a -R || test $$? = 2
-	dh_clean debian/koules.png
+	dh_clean
 
 install: build
 	dh_testdir
@@ -50,20 +48,9 @@ install: build
 	dh_clean -k 
 	dh_installdirs
 	$(MAKE) install KOULESDIR=$(CURDIR)/debian/koules/usr/games SOUNDDIR=$(CURDIR)/debian/koules/usr/lib/games/koules MANDIR=$(CURDIR)/debian/koules/usr/share/man/man6
-	dh_install debian/koules.xpm /usr/share/pixmaps/
-	dh_install debian/koules.png /usr/share/pixmaps/
-	dh_install -s debian/koules.desktop /usr/share/applications/
-	dh_link /usr/games/xkoules /usr/games/koules
-	dh_link /usr/share/man/man6/xkoules.6.gz /usr/share/man/man6/koules.6.gz
+	dh_install
 	mv debian/koules/usr/lib/games/koules/*.raw debian/koules/usr/share/games/koules/
-	dh_link /usr/share/games/koules/colize.raw /usr/lib/games/koules/colize.raw
-	dh_link /usr/share/games/koules/creator1.raw /usr/lib/games/koules/creator1.raw
-	dh_link /usr/share/games/koules/creator2.raw /usr/lib/games/koules/creator2.raw
-	dh_link /usr/share/games/koules/destroy1.raw /usr/lib/games/koules/destroy1.raw
-	dh_link /usr/share/games/koules/destroy2.raw /usr/lib/games/koules/destroy2.raw
-	dh_link /usr/share/games/koules/end.raw /usr/lib/games/koules/end.raw
-	dh_link /usr/share/games/koules/start.raw /usr/lib/games/koules/start.raw
-
+	dh_link
 
 # Build architecture-independent files here.
 binary-indep: build install
