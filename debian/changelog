@@ -1,3 +1,27 @@
+koules (1.4-19) unstable; urgency=low
+  
+  [ Paul Wise ]
+  * Drop dh_desktop.
+  
+  [ Sam Hocevar ]
+  * Update email address.
+
+  [ Stephen Kitt ]
+  * Add myself to uploaders.
+  * Remove tcl/tk recommends (Closes: #563267).
+  * Switch to source format "3.0 (quilt)":
+    - drop quilt build-dependency;
+    - ship koules.png as a binary.
+  * Add build-indep and build-arch targets.
+  * Use dh_install and dh_link parameter files.
+  * Fix a few spelling mistakes.
+  * Correct minus signs in the manpage.
+  * Standards-Version 3.9.2, no further change required.
+  * Add patch descriptions.
+  * Use GPL-2 link in debian/copyright.
+
+ -- Stephen Kitt <steve@sk2.org>  Thu, 12 Jan 2012 00:05:22 +0100
+
 koules (1.4-18) unstable; urgency=low
 
   [ Ansgar Burchardt ]
