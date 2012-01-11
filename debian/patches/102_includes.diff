@@ -1,3 +1,6 @@
+Description: Add necessary includes
+Origin: other
+
 Index: koules-1.4/rcfiles.c
 ===================================================================
 --- koules-1.4.orig/rcfiles.c	2006-11-03 11:12:56.000000000 +0100

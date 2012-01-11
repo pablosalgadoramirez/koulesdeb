@@ -1,3 +1,6 @@
+Description: Defend against buffer overflows when processing arguments
+Origin: other
+
 --- koules-1.4.orig/koules.sndsrv.linux.c
 +++ koules-1.4/koules.sndsrv.linux.c
 @@ -65,10 +65,9 @@

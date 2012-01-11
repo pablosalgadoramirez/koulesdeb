@@ -1,3 +1,6 @@
+Description: Escape minus signs in the manpage
+Author: Stephen Kitt <steve@sk2.org>
+
 --- koules-1.4.orig/xkoules.6
 +++ koules-1.4/xkoules.6
 @@ -4,7 +4,7 @@

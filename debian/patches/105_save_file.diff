@@ -1,3 +1,6 @@
+Description: Correctly check for errors when loading save files
+Origin: other
+
 --- koules-1.4.orig/rcfiles.c
 +++ koules-1.4/rcfiles.c
 @@ -126,9 +127,11 @@

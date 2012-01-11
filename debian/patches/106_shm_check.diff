@@ -1,3 +1,6 @@
+Description: Check for XShm support before using it
+Origin: other
+
 Index: koules-1.4/xlib/init.c
 ===================================================================
 --- koules-1.4.orig/xlib/init.c	2006-11-03 11:43:49.000000000 +0100

@@ -1,3 +1,6 @@
+Description: Allow building on kFreeBSD
+Origin: other
+
 --- koules-1.4.orig/koules.sndsrv.freebsd.c
 +++ koules-1.4/koules.sndsrv.freebsd.c
 @@ -14,7 +14,7 @@

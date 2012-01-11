@@ -1,3 +1,9 @@
+Description: Correct paths used in the Tcl script, and check for Tcl
+Origin: other
+
+This patch is strictly-speaing unnecessary now since we don't ship
+startkoules.
+
 --- koules-1.4.orig/koules.tcl
 +++ koules-1.4/koules.tcl
 @@ -3,9 +3,9 @@

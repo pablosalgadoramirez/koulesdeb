@@ -1,3 +1,6 @@
+Description: Centralise conditional usage messages, and declare various configuration values
+Origin: other
+
 --- koules-1.4.orig/xlib/init.c
 +++ koules-1.4/xlib/init.c
 @@ -769,6 +770,32 @@

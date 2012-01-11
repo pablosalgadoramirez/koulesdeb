@@ -1,3 +1,6 @@
+Description: Select the correct X visual
+Origin: other
+
 Index: koules-1.4/xlib/init.c
 ===================================================================
 --- koules-1.4.orig/xlib/init.c	2007-09-03 20:46:52.000000000 +0200

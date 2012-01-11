@@ -1,3 +1,6 @@
+Description: Update the assembler declarations
+Origin: other
+
 --- koules-1.4.orig/xlib/shmbitmap.c
 +++ koules-1.4/xlib/shmbitmap.c
 @@ -248,7 +248,6 @@

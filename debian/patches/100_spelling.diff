@@ -1,3 +1,6 @@
+Description: Fix various spelling mistakes
+Origin: other
+
 --- koules-1.4.orig/rcfiles.c
 +++ koules-1.4/rcfiles.c
 @@ -66,7 +66,7 @@

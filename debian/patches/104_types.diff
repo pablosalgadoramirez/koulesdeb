@@ -1,3 +1,6 @@
+Description: Correct signs on some types
+Origin: other
+
 --- koules-1.4.orig/xlib/interface.c
 +++ koules-1.4/xlib/interface.c
 @@ -154,7 +155,7 @@

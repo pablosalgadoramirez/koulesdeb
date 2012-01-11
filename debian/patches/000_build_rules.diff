@@ -1,3 +1,6 @@
+Description: Use $(CC) and describe how to build the required libraries
+Origin: other
+
 --- koules-1.4.orig/Makefile.svgalib
 +++ koules-1.4/Makefile.svgalib
 @@ -116,6 +116,6 @@
