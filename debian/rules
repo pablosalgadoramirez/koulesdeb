@@ -24,10 +24,10 @@ configure-stamp:
 	touch configure-stamp
 
 build: build-indep build-arch
-build-indep: build-indep-stamp
-build-arch:
+build-indep:
+build-arch: build-arch-stamp
 
-build-indep-stamp: configure-stamp 
+build-arch-stamp: configure-stamp 
 	dh_testdir
 	# new xmkmf stuff does strange things with the manpage
 	# this is a workaround
@@ -38,11 +38,12 @@ build-indep-stamp: configure-stamp
 clean:
 	dh_testdir
 	dh_testroot
-	rm -f build-indep-stamp configure-stamp xkoules.man
+	rm -f build-arch-stamp configure-stamp xkoules.man
 	[ ! -f Makefile ] || $(MAKE) distclean
 	dh_clean
 
-install: build
+install-indep:
+install-arch: build-arch
 	dh_testdir
 	dh_testroot
 	dh_clean -k 
@@ -53,10 +54,10 @@ install: build
 	dh_link
 
 # Build architecture-independent files here.
-binary-indep: build install
+binary-indep: build-indep install-indep
 
 # Build architecture-dependent files here.
-binary-arch: build install
+binary-arch: build-arch install-arch
 	dh_testdir
 	dh_testroot
 	dh_installchangelogs ChangeLog
