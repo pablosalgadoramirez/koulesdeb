@@ -6,8 +6,8 @@ Uploaders: Alexander Reichle-Schmehl <tolimar@debian.org>, Sam Hocevar <sho@debi
 Build-Depends: debhelper (>= 5), xutils-dev, libx11-dev, libxext-dev, sharutils
 Standards-Version: 3.9.2
 Homepage: http://www.ucw.cz/~hubicka/koules/English/koules.html
-Vcs-Svn: svn://svn.debian.org/svn/pkg-games/packages/trunk/koules/
-Vcs-Browser: http://svn.debian.org/wsvn/pkg-games/packages/trunk/koules/
+Vcs-Svn: svn://anonscm.debian.org/pkg-games/packages/trunk/koules/
+Vcs-Browser: http://anonscm.debian.org/viewvc/pkg-games/packages/trunk/koules/
 
 Package: koules
 Architecture: any

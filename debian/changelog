@@ -2,6 +2,7 @@ koules (1.4-20) unstable; urgency=low
 
   * Font data is unsigned (Closes: #688658).
   * Switch to my Debian address.
+  * Use canonical VCS URIs.
 
  -- Stephen Kitt <skitt@debian.org>  Tue, 07 May 2013 08:12:49 +0200
 
