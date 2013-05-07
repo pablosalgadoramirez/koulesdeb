@@ -1,3 +1,7 @@
+Description: Declare font data as unsigned.
+Author: Stephen Kitt <skitt@debian.org>
+Bug-Debian: http://bugs.debian.org/688658
+
 --- koules-1.4.orig/xlib/init.c
 +++ koules-1.4/xlib/init.c
 @@ -34,7 +34,7 @@
