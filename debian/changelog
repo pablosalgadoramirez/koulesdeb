@@ -5,6 +5,7 @@ koules (1.4-20) unstable; urgency=low
   * Use canonical VCS URIs.
   * Switch to debhelper compatibility level 9 and enable hardening.
   * Use dh_prep rather than "dh_clean -k".
+  * Standards-Version 3.9.4, no change required.
 
  -- Stephen Kitt <skitt@debian.org>  Tue, 07 May 2013 08:12:49 +0200
 
