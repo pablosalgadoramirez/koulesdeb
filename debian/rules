@@ -4,16 +4,10 @@
 # Uncomment this to turn on verbose mode.
 #export DH_VERBOSE=1
 
-
-
-
-CFLAGS = -Wall -g
-
-ifneq (,$(findstring noopt,$(DEB_BUILD_OPTIONS)))
-	CFLAGS += -O0
-else
-	CFLAGS += -O2
-endif
+include /usr/share/dpkg/buildflags.mk
+export CDEBUGFLAGS = $(CFLAGS)
+export LOCAL_LDFLAGS = $(LDFLAGS)
+export EXTRA_DEFINES = $(CPPFLAGS)
 
 configure: configure-stamp
 configure-stamp:
