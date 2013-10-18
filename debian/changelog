@@ -1,3 +1,9 @@
+koules (1.4-21) UNRELEASED; urgency=low
+
+  * Removed myself from uploaders.
+
+ -- Alexander Reichle-Schmehl <tolimar@debian.org>  Fri, 18 Oct 2013 17:36:21 +0200
+
 koules (1.4-20) unstable; urgency=low
 
   * Font data is unsigned (Closes: #688658).
