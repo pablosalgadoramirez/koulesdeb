@@ -7,6 +7,7 @@ koules (1.4-21) UNRELEASED; urgency=low
   * Sound isn't supported on hurd, handle the missing sound files
     correctly to enable building there.
   * Move packaging to git.
+  * Standards-Version 3.9.5, no change required.
 
  -- Stephen Kitt <skitt@debian.org>  Sat, 17 May 2014 15:34:52 +0200
 
