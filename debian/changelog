@@ -1,4 +1,4 @@
-koules (1.4-21) UNRELEASED; urgency=low
+koules (1.4-21) unstable; urgency=low
 
   [ Alexander Reichle-Schmehl ]
   * Removed myself from uploaders.
@@ -9,7 +9,7 @@ koules (1.4-21) UNRELEASED; urgency=low
   * Move packaging to git.
   * Standards-Version 3.9.5, no change required.
 
- -- Stephen Kitt <skitt@debian.org>  Sat, 17 May 2014 15:34:52 +0200
+ -- Stephen Kitt <skitt@debian.org>  Sat, 17 May 2014 15:38:56 +0200
 
 koules (1.4-20) unstable; urgency=low
 
