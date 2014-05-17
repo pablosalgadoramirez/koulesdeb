@@ -1,8 +1,13 @@
 koules (1.4-21) UNRELEASED; urgency=low
 
+  [ Alexander Reichle-Schmehl ]
   * Removed myself from uploaders.
 
- -- Alexander Reichle-Schmehl <tolimar@debian.org>  Fri, 18 Oct 2013 17:36:21 +0200
+  [ Stephen Kitt ]
+  * Sound isn't supported on hurd, handle the missing sound files
+    correctly to enable building there.
+
+ -- Stephen Kitt <skitt@debian.org>  Sat, 17 May 2014 15:34:52 +0200
 
 koules (1.4-20) unstable; urgency=low
 

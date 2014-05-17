@@ -44,7 +44,7 @@ install-arch: build-arch
 	dh_installdirs
 	$(MAKE) install KOULESDIR=$(CURDIR)/debian/koules/usr/games SOUNDDIR=$(CURDIR)/debian/koules/usr/lib/games/koules MANDIR=$(CURDIR)/debian/koules/usr/share/man/man6
 	dh_install
-	mv debian/koules/usr/lib/games/koules/*.raw debian/koules/usr/share/games/koules/
+	for file in debian/koules/usr/lib/games/koules/*.raw; do if [ -f $$file ]; then mv $$file debian/koules/usr/share/games/koules/; fi; done
 	dh_link
 
 # Build architecture-independent files here.
