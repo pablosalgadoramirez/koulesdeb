@@ -1,9 +1,9 @@
-koules (1.4-22) UNRELEASED; urgency=medium
+koules (1.4-22) unstable; urgency=medium
 
   * Specify that "control" (in the koules source) is unsigned; thanks to
     Michael Tautschnig for pointing our the issue (Closes: #749207).
 
- -- Stephen Kitt <skitt@debian.org>  Sun, 25 May 2014 22:47:08 +0200
+ -- Stephen Kitt <skitt@debian.org>  Tue, 08 Jul 2014 08:14:09 +0200
 
 koules (1.4-21) unstable; urgency=low
 
