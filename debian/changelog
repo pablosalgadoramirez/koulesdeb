@@ -1,3 +1,10 @@
+koules (1.4-23) UNRELEASED; urgency=medium
+
+  * Fix a couple of spelling mistakes, thanks to Raphael Geissert for
+    the patch (Closes: #772493).
+
+ -- Stephen Kitt <skitt@debian.org>  Sun, 07 Dec 2014 23:52:39 +0100
+
 koules (1.4-22) unstable; urgency=medium
 
   * Specify that "control" (in the koules source) is unsigned; thanks to

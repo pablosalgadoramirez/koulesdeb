@@ -1,0 +1,31 @@
+From: Raphael Geissert <geissert@debian.org>
+Subject: Bug#772493: [PATCH] koules: correct a few spelling mistakes
+
+Hi,
+
+Just to correct a few spelling mistakes I found at random in the Debian
+archive.
+
+Cheers.
+
+---
+--- a/server.c
++++ b/server.c
+@@ -342,7 +342,7 @@
+     ssendallreliable (buffer, HEADSIZE + 1);
+   if (registered == connected)
+     {
+-      printf ("All clients sucesfully registered. Entering configure mode\n");
++      printf ("All clients successfully registered. Entering configure mode\n");
+       close (Socket), Socket = -1;
+       PUTHEAD (CMENU2);
+       ssendallreliable (buffer, HEADSIZE);
+@@ -378,7 +378,7 @@
+      ssend ( client,buffer, HEADSIZE+2); */
+   if (registered == connected)
+     {
+-      printf ("All clients sucesfully registered. Starting game\n");
++      printf ("All clients successfully registered. Starting game\n");
+       PUTHEAD (CGAME);
+       ssendallreliable (buffer, HEADSIZE);
+       gamemode = GAME;
