@@ -1,4 +1,4 @@
-koules (1.4-23) UNRELEASED; urgency=medium
+koules (1.4-23) unstable; urgency=medium
 
   * Fix a couple of spelling mistakes, thanks to Raphael Geissert for
     the patch (Closes: #772493).
@@ -6,7 +6,7 @@ koules (1.4-23) UNRELEASED; urgency=medium
   * Rewrite debian/copyright in DEP-5 format.
   * Refresh patches.
 
- -- Stephen Kitt <skitt@debian.org>  Sun, 07 Dec 2014 23:52:39 +0100
+ -- Stephen Kitt <skitt@debian.org>  Sat, 02 May 2015 18:01:16 +0200
 
 koules (1.4-22) unstable; urgency=medium
 
