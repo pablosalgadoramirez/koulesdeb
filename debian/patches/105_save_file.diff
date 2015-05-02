@@ -1,9 +1,9 @@
 Description: Correctly check for errors when loading save files
 Origin: other
 
---- koules-1.4.orig/rcfiles.c
-+++ koules-1.4/rcfiles.c
-@@ -126,9 +127,11 @@
+--- a/rcfiles.c
++++ b/rcfiles.c
+@@ -127,9 +127,11 @@
  #endif
    if ((controls = fopen (fullname, "r")) == NULL)
      {
@@ -18,7 +18,7 @@ Origin: other
        goto skip;
      }
    fread (keys, 1, sizeof (keys), controls);	/*save user defined keys */
-@@ -157,9 +160,11 @@
+@@ -158,9 +160,11 @@
  #endif
    if ((levels = fopen (fullname, "r")) == NULL)
      {

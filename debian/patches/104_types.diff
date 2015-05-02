@@ -1,9 +1,9 @@
 Description: Correct signs on some types
 Origin: other
 
---- koules-1.4.orig/xlib/interface.c
-+++ koules-1.4/xlib/interface.c
-@@ -154,7 +155,7 @@
+--- a/xlib/interface.c
++++ b/xlib/interface.c
+@@ -155,7 +155,7 @@
  	  {
  	    register unsigned char *data = (unsigned char *) source.vbuff,
  	                   *end = (unsigned char *) source.vbuff + MAPWIDTH * (MAPHEIGHT + 20);
@@ -12,9 +12,9 @@ Origin: other
  	    while (data < end)
  	      {
  		*out = rpixels[*data];
---- koules-1.4.orig/koules.sndsrv.linux.c
-+++ koules-1.4/koules.sndsrv.linux.c
-@@ -181,7 +180,7 @@
+--- a/koules.sndsrv.linux.c
++++ b/koules.sndsrv.linux.c
+@@ -180,7 +180,7 @@
  void
  do_everything (int dsp, int is_pcsp)
  {
