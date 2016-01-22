@@ -1,3 +1,9 @@
+koules (1.4-24) UNRELEASED; urgency=medium
+
+  * Switch to https: VCS URIs (see #810378).
+
+ -- Stephen Kitt <skitt@debian.org>  Fri, 22 Jan 2016 19:01:49 +0100
+
 koules (1.4-23) unstable; urgency=medium
 
   * Fix a couple of spelling mistakes, thanks to Raphael Geissert for
