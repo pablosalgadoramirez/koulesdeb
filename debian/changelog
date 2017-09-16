@@ -2,6 +2,7 @@ koules (1.4-24) UNRELEASED; urgency=medium
 
   * Switch to https: VCS URIs (see #810378).
   * Switch to debhelper compatibility level 10.
+  * Drop old menu support.
 
  -- Stephen Kitt <skitt@debian.org>  Fri, 22 Jan 2016 19:01:49 +0100
 

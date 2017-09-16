@@ -7,9 +7,6 @@ set -e
 
 case "$1" in
     configure)
-    if [ -x /usr/bin/update-menus ] ; then
-      update-menus
-    fi
     if [ -d /usr/doc -a -h /usr/doc/koules -a -d /usr/share/doc/koules ]; then
       rm -f /usr/doc/koules
     fi
