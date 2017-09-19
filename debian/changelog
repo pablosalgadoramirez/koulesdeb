@@ -9,6 +9,7 @@ koules (1.4-24) UNRELEASED; urgency=medium
   * Use short dh style.
   * Clean up debian/control using cme.
   * Standards-Version 4.1.0, no further change required.
+  * Drop obsolete sharutils build-dependency.
 
  -- Stephen Kitt <skitt@debian.org>  Fri, 22 Jan 2016 19:01:49 +0100
 
