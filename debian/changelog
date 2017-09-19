@@ -6,6 +6,7 @@ koules (1.4-24) UNRELEASED; urgency=medium
   * Drop obsolete postinst and prerm, they dealt with the /usr/share/doc
     migration.
   * Update spelling fixes.
+  * Use short dh style.
 
  -- Stephen Kitt <skitt@debian.org>  Fri, 22 Jan 2016 19:01:49 +0100
 
