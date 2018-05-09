@@ -7,7 +7,7 @@ Build-Depends: debhelper (>= 11~),
                xutils-dev,
                libx11-dev,
                libxext-dev
-Standards-Version: 4.1.0
+Standards-Version: 4.1.4
 Vcs-Browser: https://salsa.debian.org/games-team/koules
 Vcs-Git: https://salsa.debian.org/games-team/koules.git
 Homepage: http://www.ucw.cz/~hubicka/koules/English/koules.html

@@ -5,6 +5,7 @@ koules (1.4-25) UNRELEASED; urgency=medium
   * Update debian/copyright.
   * Drop Sam and Barry from uploaders, they haven’t been active in a
     long time.
+  * Standards-Version 4.1.4, no further change required.
 
  -- Stephen Kitt <skitt@debian.org>  Wed, 09 May 2018 11:39:54 +0200
 
@@ -67,10 +68,10 @@ koules (1.4-20) unstable; urgency=low
  -- Stephen Kitt <skitt@debian.org>  Tue, 07 May 2013 08:12:49 +0200
 
 koules (1.4-19) unstable; urgency=low
-  
+
   [ Paul Wise ]
   * Drop dh_desktop.
-  
+
   [ Sam Hocevar ]
   * Update email address.
 
@@ -351,14 +352,14 @@ koules (1.3-2) contrib; urgency=low
 
   * Fixed bad version number (fixes #7372).
   * Added check for ENOENT when reading configuration files (fixes #5883).
-  
+
  -- Klee Dienes <klee@debian.org>  Tue, 25 Feb 1997 13:35:53 -0500
 
 koules (1.3-1) contrib; urgency=low
 
   * Updated to new upstream version (fixes #6865).
   * Minor packaging changes.
-  
+
  -- Klee Dienes <klee@debian.org>  Sat, 8 Feb 1997 13:37:58 -0500
 
 koules (1.2-3) contrib; urgency=low
