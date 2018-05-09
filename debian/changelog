@@ -1,6 +1,7 @@
 koules (1.4-25) UNRELEASED; urgency=medium
 
   * Migrate to Salsa.
+  * Switch to debhelper compatibility level 11.
 
  -- Stephen Kitt <skitt@debian.org>  Wed, 09 May 2018 11:39:54 +0200
 

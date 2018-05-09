@@ -5,7 +5,7 @@ Uploaders: Sam Hocevar <sho@debian.org>,
            Stephen Kitt <skitt@debian.org>
 Section: games
 Priority: optional
-Build-Depends: debhelper (>= 10),
+Build-Depends: debhelper (>= 11~),
                xutils-dev,
                libx11-dev,
                libxext-dev
