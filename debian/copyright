@@ -1,4 +1,4 @@
-Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: koules
 Source: http://www.ucw.cz/~hubicka/koules/English/koules.html
 
@@ -9,10 +9,10 @@ Copyright: 1995, 1996 Jan Hubicka, Kamil Toman, Ludvik Tesar,
 License: GPL-2+
 
 Files: debian/*
-Copyright: 2006-2009       Alexander Reiche-Schmehl
-           2006            Sam Hocevar
-	   2007-2009       Barry deFreese
-	   2012-2015, 2017 Stephen Kitt
+Copyright: 2006-2009             Alexander Reiche-Schmehl
+           2006                  Sam Hocevar
+	   2007-2009             Barry deFreese
+	   2012-2015, 2017, 2018 Stephen Kitt
 License: GPL-2+
 
 License: GPL-2+
