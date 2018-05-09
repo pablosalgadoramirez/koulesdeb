@@ -1,3 +1,9 @@
+koules (1.4-25) UNRELEASED; urgency=medium
+
+  * Migrate to Salsa.
+
+ -- Stephen Kitt <skitt@debian.org>  Wed, 09 May 2018 11:39:54 +0200
+
 koules (1.4-24) unstable; urgency=medium
 
   * Switch to https: VCS URIs (see #810378).
