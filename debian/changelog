@@ -9,6 +9,7 @@ koules (1.4-26) UNRELEASED; urgency=medium
   * Set “Rules-Requires-Root: no”.
   * Switch to secure URLs.
   * Switch to debhelper compatibility level 12.
+  * Standards-Version 4.4.0, no further change required.
 
  -- Stephen Kitt <skitt@debian.org>  Wed, 02 Oct 2019 08:51:05 +0200
 
