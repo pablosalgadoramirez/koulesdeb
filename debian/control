@@ -16,7 +16,9 @@ Package: koules
 Architecture: any
 Depends: ${shlibs:Depends},
          ${misc:Depends}
-Recommends: oss-compat
+# xfonts-base is needed for the schumacher font
+Recommends: oss-compat,
+            xfonts-base
 Description: abstract space action game
  Koules is a fast action arcade-style game. This version is compiled for X11.
  It has cool 256 color graphics, a multiplayer mode for up to 5 players, full

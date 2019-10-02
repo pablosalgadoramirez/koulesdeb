@@ -4,8 +4,10 @@ koules (1.4-26) UNRELEASED; urgency=medium
     caused the build to be racy, since the first step in their build is to
     delete them (so one build would start building, the second would
     delete the output, causing the first to fail). Closes: #882293.
+  * Recommend xfonts-base since Koules needs the schumacher fonts.
+    Closes: #941408.
 
- -- Stephen Kitt <skitt@debian.org>  Mon, 25 Jun 2018 20:41:18 +0200
+ -- Stephen Kitt <skitt@debian.org>  Wed, 02 Oct 2019 08:51:05 +0200
 
 koules (1.4-25) unstable; urgency=medium
 
