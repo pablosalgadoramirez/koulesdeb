@@ -1,4 +1,4 @@
-koules (1.4-26) UNRELEASED; urgency=medium
+koules (1.4-26) unstable; urgency=medium
 
   * Avoid building libutils.a and libxlib.a twice. Building them twice
     caused the build to be racy, since the first step in their build is to
@@ -11,7 +11,7 @@ koules (1.4-26) UNRELEASED; urgency=medium
   * Switch to debhelper compatibility level 12.
   * Standards-Version 4.4.0, no further change required.
 
- -- Stephen Kitt <skitt@debian.org>  Wed, 02 Oct 2019 08:51:05 +0200
+ -- Stephen Kitt <skitt@debian.org>  Wed, 02 Oct 2019 09:01:25 +0200
 
 koules (1.4-25) unstable; urgency=medium
 
