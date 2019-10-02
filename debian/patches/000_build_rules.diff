@@ -1,4 +1,4 @@
-Description: Use $(CC) and describe how to build the required libraries
+Description: Use $(CC)
 Origin: other
 
 --- koules-1.4.orig/Makefile.svgalib
@@ -11,19 +11,3 @@ Origin: other
 +	$(CC) -I svgalib $(DEFINES) -MM $(patsubst %.o,%.c,$(PROGS_O)) >>.depend
  
  include .depend
---- koules-1.4.orig/Imakefile
-+++ koules-1.4/Imakefile
-@@ -73,7 +73,12 @@
- 
- LOCAL_LIBRARIES = util/libutils.a xlib/libxlib.a $(NASLIB) $(XLIB) $(EXTRALIB)  -lm 
- DEPLIBS= util/libutils.a xlib/libxlib.a $(DEPXLIB)
-- 
-+
-+util/libutils.a::
-+	cd util && make libutils.a
-+
-+xlib/libxlib.a::
-+	cd xlib && make libxlib.a
- 
- MakeSubdirs($(SUBDIRS))
- DependSubdirs($(SUBDIRS))
