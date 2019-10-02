@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: koules
-Source: http://www.ucw.cz/~hubicka/koules/English/koules.html
+Source: https://www.ucw.cz/~hubicka/koules/English/koules.html
 
 Files: *
 Copyright: 1995, 1996 Jan Hubicka, Kamil Toman, Ludvik Tesar,
