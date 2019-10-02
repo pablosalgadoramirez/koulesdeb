@@ -8,6 +8,7 @@ koules (1.4-26) UNRELEASED; urgency=medium
     Closes: #941408.
   * Set “Rules-Requires-Root: no”.
   * Switch to secure URLs.
+  * Switch to debhelper compatibility level 12.
 
  -- Stephen Kitt <skitt@debian.org>  Wed, 02 Oct 2019 08:51:05 +0200
 
