@@ -6,6 +6,7 @@ koules (1.4-26) UNRELEASED; urgency=medium
     delete the output, causing the first to fail). Closes: #882293.
   * Recommend xfonts-base since Koules needs the schumacher fonts.
     Closes: #941408.
+  * Set “Rules-Requires-Root: no”.
 
  -- Stephen Kitt <skitt@debian.org>  Wed, 02 Oct 2019 08:51:05 +0200
 
