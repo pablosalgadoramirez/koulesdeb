@@ -16,3 +16,4 @@
 112_unsigned_control.diff
 113_spelling_fixes.diff
 114_destdir.diff
+double-declaration.patch
