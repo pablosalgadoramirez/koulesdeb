@@ -1,6 +1,7 @@
 koules (1.4-27) UNRELEASED; urgency=medium
 
   * Ensure variables are only declared once. Closes: #957409.
+  * Standards-Version 4.5.0, no change required.
 
  -- Stephen Kitt <skitt@debian.org>  Sat, 16 May 2020 17:37:33 +0200
 
