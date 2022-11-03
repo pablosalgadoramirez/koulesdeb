@@ -1,6 +1,7 @@
 koules (1.4-28) UNRELEASED; urgency=medium
 
   * debian/copyright: use spaces rather than tabs to start continuation lines.
+  * Bump debhelper from old 12 to 13.
 
  -- Debian Janitor <janitor@jelmer.uk>  Thu, 03 Nov 2022 03:44:18 -0000
 
