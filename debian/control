@@ -3,11 +3,11 @@ Maintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>
 Uploaders: Stephen Kitt <skitt@debian.org>
 Section: games
 Priority: optional
-Build-Depends: debhelper-compat (= 12),
+Build-Depends: debhelper-compat (= 13),
                xutils-dev,
                libx11-dev,
                libxext-dev
-Standards-Version: 4.5.0
+Standards-Version: 4.6.1
 Vcs-Browser: https://salsa.debian.org/games-team/koules
 Vcs-Git: https://salsa.debian.org/games-team/koules.git
 Homepage: https://www.ucw.cz/~hubicka/koules/English/koules.html
