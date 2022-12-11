@@ -1,10 +1,11 @@
-koules (1.4-28) UNRELEASED; urgency=medium
+koules (1.4-28) unstable; urgency=medium
 
+  [ Debian Janitor ]
   * debian/copyright: use spaces rather than tabs to start continuation lines.
   * Bump debhelper from old 12 to 13.
   * Update standards version to 4.6.1, no changes needed.
 
- -- Debian Janitor <janitor@jelmer.uk>  Thu, 03 Nov 2022 03:44:18 -0000
+ -- Stephen Kitt <skitt@debian.org>  Sun, 11 Dec 2022 21:13:43 +0100
 
 koules (1.4-27) unstable; urgency=medium
 
