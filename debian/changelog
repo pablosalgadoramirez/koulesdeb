@@ -1,10 +1,10 @@
-koules (1.4-29) UNRELEASED; urgency=medium
+koules (1.4-29) unstable; urgency=medium
 
   * Fix function declarations to compile as C23. Closes: #1097090.
   * Remove the old FSF address from debian/copyright.
   * Standards-Version 4.7.2, no change required.
 
- -- Stephen Kitt <skitt@debian.org>  Mon, 08 Sep 2025 19:46:55 +0200
+ -- Stephen Kitt <skitt@debian.org>  Mon, 08 Sep 2025 20:35:22 +0200
 
 koules (1.4-28) unstable; urgency=medium
 
