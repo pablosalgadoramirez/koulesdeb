@@ -1,0 +1,25 @@
+Description: Use C23-compliant function declarations
+Author: Stephen Kitt <skitt@debian.org>
+
+--- a/koules.sndsrv.linux.c
++++ b/koules.sndsrv.linux.c
+@@ -43,7 +43,7 @@
+ 
+ /* Terminate: Signal Handler */
+ void
+-quit ()
++quit (int signum)
+ {
+   exit (0);
+ }
+@@ -283,9 +283,7 @@
+ 
+ 
+ int
+-main (argc, argv)
+-     int             argc;
+-     char          **argv;
++main (int argc, char **argv)
+ {
+   int             dsp, is_pcsp;
+ 
