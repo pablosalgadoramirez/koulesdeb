@@ -1,6 +1,7 @@
 koules (1.4-29) UNRELEASED; urgency=medium
 
   * Fix function declarations to compile as C23. Closes: #1097090.
+  * Remove the old FSF address from debian/copyright.
 
  -- Stephen Kitt <skitt@debian.org>  Mon, 08 Sep 2025 19:46:55 +0200
 
